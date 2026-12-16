@@ -1,0 +1,9 @@
+{
+  "name": "NGULIK — Belajar Sampai Bisa",
+  "short_name": "NGULIK",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#171717",
+  "description": "Platform belajar keterampilan kreatif."
+}

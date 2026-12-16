@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="NGULIK - Belajar Sampai Bisa. Platform belajar keterampilan kreatif melalui video, tantangan, dan komunitas.">
+  <title>NGULIK — Belajar Sampai Bisa</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-go="home" aria-label="NGULIK Beranda"><span class="brand-mark">N</span><span>NGULIK<small>Belajar Sampai Bisa</small></span></button>
+      <div class="top-actions"><span class="xp-pill">✦ <b id="xpTop">190</b> XP</span><button class="avatar" data-go="profile">U</button></div>
+    </header>
+
+    <main id="app">
+      <section class="screen active" id="welcome">
+        <div class="welcome-card">
+          <div class="logo-box">LOGO NGULIK</div>
+          <p class="eyebrow">BELAJAR SAMPAI BISA</p>
+          <h1>Belajar 1 Menit,<br><em>langsung bisa.</em></h1>
+          <p class="muted">Geser video, praktik, dapat feedback, dan bangun portofolio.</p>
+          <button class="btn primary wide" data-go="login">Mulai</button>
+          <button class="btn wide" data-go="login">Saya sudah punya akun</button>
+        </div>
+      </section>
+
+      <section class="screen" id="login">
+        <div class="auth-wrap">
+          <div class="logo-box">LOGO NGULIK</div><h1>Masuk ke NGULIK</h1>
+          <label>Email / No. HP<input id="loginEmail" type="text" placeholder="nama@email.com"></label>
+          <label>Password<input id="loginPass" type="password" placeholder="Masukkan password"></label>
+          <button class="btn primary wide" id="loginBtn">Masuk</button>
+          <div class="or">atau</div><button class="btn wide" id="googleBtn">Masuk dengan Google (demo)</button>
+          <button class="btn wide" data-go="register">Buat akun baru</button>
+          <p class="muted center tiny">Lupa password? <a href="#" data-go="register">Daftar</a></p>
+        </div>
+      </section>
+
+      <section class="screen" id="register">
+        <div class="page-head"><p class="eyebrow">LANGKAH 1 DARI 3</p><h1>Buat Akun</h1><p class="muted">Mulai perjalanan belajarmu.</p></div>
+        <label>Nama Lengkap<input id="regName" placeholder="Nama kamu"></label>
+        <label>Email / No. HP<input id="regEmail" placeholder="nama@email.com"></label>
+        <label>Password<input id="regPass" type="password" placeholder="Minimal 6 karakter"></label>
+        <label>Ulangi Password<input id="regPass2" type="password" placeholder="Ulangi password"></label>
+        <button class="btn primary wide" id="registerBtn">Daftar</button>
+        <p class="center tiny muted">Dengan mendaftar, kamu menyetujui ketentuan NGULIK.</p>
+      </section>
+
+      <section class="screen" id="verify">
+        <p class="eyebrow">LANGKAH 2 DARI 3</p><h1>Verifikasi</h1>
+        <p class="muted">Masukkan kode demo yang dikirim ke email / No. HP kamu.</p>
+        <div class="otp-row"><input maxlength="1" value="1"><input maxlength="1" value="2"><input maxlength="1" value="3"><input maxlength="1" value="4"><input maxlength="1" value="5"><input maxlength="1" value="6"></div>
+        <button class="btn primary wide" data-go="interests">Verifikasi</button>
+        <p class="tiny muted">Untuk prototipe, gunakan kode demo 123456.</p>
+      </section>
+
+      <section class="screen" id="interests">
+        <p class="eyebrow">LANGKAH 3 DARI 3</p><h1>Kamu mau ngulik apa?</h1><p class="muted">Pilih minat belajar. Kamu bisa mengubahnya nanti.</p>
+        <div class="choice-grid">
+          <button class="choice selected">Desain</button><button class="choice">Video</button><button class="choice">Coding</button><button class="choice">Marketing</button>
+        </div>
+        <h3>Tujuan belajar</h3><div class="stack"><button class="choice">Tambah Skill</button><button class="choice">Cari kerja / freelance</button><button class="choice">Kembangkan UMKM</button></div>
+        <button class="btn primary wide" data-go="home">Lanjut ke Beranda</button>
+      </section>
+
+      <section class="screen" id="home">
+        <div class="greeting"><div><p class="eyebrow">SELAMAT DATANG KEMBALI</p><h1>Hai, <span id="userName">Ngulik Learner</span>! 👋</h1><p class="muted">Satu langkah kecil hari ini.</p></div><div class="streak">🔥 <b>5</b><small>hari streak</small></div></div>
+        <div class="section-title"><h2>Video untukmu</h2><button class="text-btn" data-go="discover">Lihat semua →</button></div>
+        <article class="video-card">
+          <div class="video-art"><span class="play">▶</span><span class="duration">01:00</span><div class="art-caption">DESAIN LOGO<br><b>Mulai dari bentuk dasar</b></div></div>
+          <div class="video-meta"><div><b>Bikin logo dari bentuk dasar</b><small>Mentor Sugeng · Desain</small></div><span>♡ 2,4k</span></div>
+          <div class="button-row"><button class="btn small" id="likeVideo">♡ Suka</button><button class="btn small" data-go="challenge">Coba tantangan</button><button class="btn small" data-go="discussion">Tanya</button></div>
+        </article>
+        <div class="section-title"><h2>Lanjutkan belajar</h2><button class="text-btn" data-go="paths">Semua jalur →</button></div>
+        <article class="path-mini" data-go="path-detail"><div class="path-icon">✳</div><div class="grow"><b>Desain Logo Pemula</b><small>12 video · 12 menit</small><div class="progress"><span style="width:35%"></span></div></div><b>35%</b></article>
+        <div class="section-title"><h2>Tantangan hari ini</h2></div>
+        <article class="challenge-banner"><div><p class="eyebrow">30 DETIK · 10 XP</p><h3>Kenali bentuk dasar logo</h3><p class="muted">Jawab pertanyaan singkat dari video.</p></div><button class="btn primary" data-go="challenge">Mulai →</button></article>
+      </section>
+
+      <section class="screen" id="discover">
+        <p class="eyebrow">TEMUKAN MATERI</p><h1>Cari video atau kelas...</h1>
+        <input id="searchInput" placeholder="Cari desain, video, coding...">
+        <div class="chips"><button class="chip active">Desain</button><button class="chip">Video</button><button class="chip">Suka</button></div>
+        <div id="searchResults" class="stack">
+          <article class="list-card" data-go="class-detail"><div class="thumb">✳</div><div class="grow"><b>Desain Logo Pemula</b><small>12 video · 12 menit</small><small>Gratis untuk pemula</small></div><span>›</span></article>
+          <article class="list-card" data-go="class-detail"><div class="thumb">▶</div><div class="grow"><b>Editing Reels</b><small>10 video · 10 menit</small><small>Video · Pemula</small></div><span>›</span></article>
+          <article class="list-card" data-go="class-detail"><div class="thumb">◎</div><div class="grow"><b>Digital Marketing UMKM</b><small>18 video · 30 menit</small><small>Ngulik Plus</small></div><span>›</span></article>
+        </div>
+      </section>
+
+      <section class="screen" id="class-detail">
+        <button class="back" data-go="discover">← Kembali</button><div class="hero-tile">VIDEO PRATINJAU GRATIS</div>
+        <p class="eyebrow">KELAS DESAIN LOGO</p><h1>Desain Logo Pemula</h1>
+        <div class="stats"><span>▶ 12 video</span><span>◷ 12 menit</span><span>★ 4,8/5</span></div>
+        <div class="info-box"><b>Yang akan kamu buat:</b><p class="muted">Logo sederhana untuk brand pilihanmu.</p></div>
+        <div class="info-box"><b>Isi kelas</b><p>1. Mengenal bentuk dasar<br>2. Warna untuk brand<br>3. Bikin logo dari bentuk dasar<br>4. Tipografi dan finishing</p></div>
+        <div class="info-box"><b>Ulasan peserta</b><p class="muted">4,8/5 dari 390 peserta</p></div>
+        <button class="btn primary wide" data-go="plans">Beli Rp0 / Coba Gratis</button>
+      </section>
+
+      <section class="screen" id="challenge">
+        <p class="eyebrow">TANTANGAN 30 DETIK</p><h1>Langsung praktik, bukan hafalan.</h1>
+        <div class="question-card"><div class="question-visual">◯　△　□</div><h3>Manakah bentuk dasar yang sering dipakai untuk menyusun logo?</h3>
+          <div class="answer-list"><button class="answer">A. Lingkaran, segitiga, persegi</button><button class="answer">B. Hanya garis lengkung</button><button class="answer">C. Hanya tulisan</button></div>
+        </div>
+        <p class="muted tiny">Tugas praktik (opsional)</p><label class="upload-box">＋ Upload hasil karya (file / kamera)<input id="taskFile" type="file" accept="image/*" capture="environment"></label><p id="fileName" class="tiny muted"></p>
+        <button class="btn primary wide" id="submitChallenge">Kirim jawaban</button>
+      </section>
+
+      <section class="screen" id="result">
+        <div class="result-mark">✓</div><p class="eyebrow center">TANTANGAN SELESAI</p><h1 class="center">Mantap! Kamu berhasil.</h1>
+        <div class="reward-card"><h2>+10 XP</h2><p>Streak 5 hari terjaga 🔥</p><p class="muted">Jawaban benar! Bentuk dasar membantu membangun struktur logo.</p></div>
+        <button class="btn primary wide" data-go="home">Video berikutnya</button><button class="btn wide" data-go="challenge">Ulangi tantangan</button>
+      </section>
+
+      <section class="screen" id="paths">
+        <p class="eyebrow">BELAJAR SESUAI TUJUAN</p><h1>Jalur Belajar</h1>
+        <div class="chips"><button class="chip active">Desain</button><button class="chip">Video</button><button class="chip">Coding</button></div>
+        <div class="stack">
+          <article class="list-card" data-go="path-detail"><div class="thumb">✳</div><div class="grow"><b>Desain Logo Pemula</b><small>12 video | 12 menit</small><div class="progress"><span style="width:35%"></span></div></div></article>
+          <article class="list-card" data-go="path-detail"><div class="thumb">▣</div><div class="grow"><b>Editing Reels</b><small>10 video | 10 menit</small><div class="progress"><span style="width:0%"></span></div></div></article>
+          <article class="list-card"><div class="thumb">◎</div><div class="grow"><b>Digital Marketing UMKM</b><small>Buka dengan Ngulik Plus</small></div></article>
+        </div>
+      </section>
+
+      <section class="screen" id="path-detail">
+        <button class="back" data-go="paths">← Jalur Belajar</button><p class="eyebrow">12 VIDEO | 12 MENIT</p><h1>Desain Logo Pemula</h1><div class="progress"><span style="width:35%"></span></div>
+        <div class="lesson done">✓ 1. Mengenal bentuk dasar <small>Selesai</small></div><div class="lesson done">✓ 2. Warna untuk brand <small>Selesai</small></div><div class="lesson current">▶ 3. Bikin logo dari bentuk dasar <small>Sedang dipelajari</small></div><div class="lesson">4. Tipografi <small>Berikutnya</small></div>
+        <button class="btn primary wide" data-go="lesson">Lanjutkan Belajar</button>
+      </section>
+
+      <section class="screen" id="lesson">
+        <button class="back" data-go="path-detail">← Kembali ke jalur</button><div class="lesson-video"><span class="play">▶</span><small>VIDEO PEMBELAJARAN · 01:00</small></div>
+        <h1>Bikin logo dari bentuk dasar</h1><p class="muted">Mentor Sugeng · Desain</p>
+        <div class="info-box"><b>Ringkasan materi</b><p>Gabungkan bentuk sederhana untuk membuat simbol yang mudah dikenali.</p></div>
+        <button class="btn primary wide" data-go="challenge">Kerjakan tantangan</button>
+      </section>
+
+      <section class="screen" id="community">
+        <p class="eyebrow">RUANG BERBAGI</p><h1>Komunitas</h1>
+        <div class="chips"><button class="chip active">Forum</button><button class="chip">Tanya</button><button class="chip">Showcase</button></div>
+        <div class="stack">
+          <article class="post-card"><b>Kak Dimas</b><p>Kenapa warna logoku kusam?</p><span class="tag">8 balasan</span><div class="mini-art">Gambar karya</div></article>
+          <article class="post-card"><b>Sari</b><p>Ini hasil karya logo pertamaku.</p><div class="mini-art">Karya Logo</div><small class="muted">Mentor memberi feedback</small></article>
+          <article class="post-card"><b>Mentor Sugeng</b><p>Coba naikkan kontras warna agar lebih mudah dibaca.</p></article>
+        </div>
+        <button class="btn primary wide" data-go="new-post">＋ Buat Postingan</button>
+      </section>
+
+      <section class="screen" id="discussion">
+        <button class="back" data-go="community">← Komunitas</button><h1>Diskusi</h1><article class="post-card"><b>Kak Dimas</b><p>Kenapa warna logoku kusam?</p><div class="mini-art">Gambar karya</div></article>
+        <div class="stack"><article class="post-card"><b>Mentor Sugeng</b><p>Coba naikkan kontras warna.</p></article><article class="post-card"><b>Rani</b><p>Aku juga pernah, pakai palet 3 warna saja.</p></article></div>
+        <label>Balas diskusi<textarea id="replyText" placeholder="Tulis balasan..."></textarea></label><button class="btn primary wide" id="replyBtn">Kirim</button>
+      </section>
+
+      <section class="screen" id="new-post">
+        <button class="back" data-go="community">← Kembali</button><h1>Postingan Baru</h1>
+        <label>Judul<input id="postTitle" placeholder="Judul postingan"></label><label>Tulis isi / pertanyaan<textarea id="postBody" placeholder="Ceritakan karya atau pertanyaanmu..."></textarea></label>
+        <label class="upload-box">＋ Lampiran gambar / karya<input type="file" accept="image/*" capture="environment"></label>
+        <p class="muted tiny">Kategori</p><div class="chips"><button class="chip active">Tanya</button><button class="chip">Showcase</button></div>
+        <button class="btn primary wide" id="publishBtn">Posting</button>
+      </section>
+
+      <section class="screen" id="profile">
+        <div class="profile-head"><div class="profile-avatar">U</div><div><h1 id="profileName">Nama User</h1><p class="muted">Streak 5 hari | <span id="profileXP">190</span> XP</p></div></div>
+        <div class="badge-row"><span>🏅 Pemula</span><span>🔥 Konsisten</span><span>✦ Kreatif</span></div>
+        <div class="section-title"><h2>Portofolio</h2><button class="text-btn" data-go="portfolio">Lihat semua</button></div>
+        <div class="portfolio-grid"><div class="portfolio-tile">Karya 1</div><div class="portfolio-tile">Karya 2</div></div>
+        <button class="btn wide" data-go="certificates">Sertifikat Saya</button><button class="btn wide" data-go="portfolio">Bagikan Portofolio</button>
+        <button class="btn wide" data-go="plans">Paket NGULIK</button>
+      </section>
+
+      <section class="screen" id="portfolio">
+        <button class="back" data-go="profile">← Profil</button><h1>Portofolio</h1><div class="portfolio-grid"><div class="portfolio-tile">Karya 1</div><div class="portfolio-tile">Karya 2</div><button class="portfolio-tile" id="addWork">＋ Tambah</button><div class="portfolio-tile">Karya 4</div></div>
+        <label>Ambil foto karya<input id="portfolioFile" type="file" accept="image/*" capture="environment"></label>
+        <p class="muted tiny">Tips karya: judul, deskripsi, tools yang dipakai.</p><button class="btn primary wide" id="savePortfolio">Simpan portofolio</button>
+      </section>
+
+      <section class="screen" id="certificates">
+        <button class="back" data-go="profile">← Profil</button><h1>Sertifikat</h1>
+        <article class="certificate"><p class="eyebrow">NGULIK CERTIFICATE</p><h2>Desain Logo Pemula</h2><p>Diselesaikan 5 Nov 2026</p><button class="btn small" id="downloadCert">Lihat / Cetak</button></article>
+        <article class="certificate muted-card"><h3>Editing Reels</h3><p>Belum selesai (40%)</p></article>
+      </section>
+
+      <section class="screen" id="plans">
+        <button class="back" data-go="profile">← Kembali</button><p class="eyebrow">PILIH PAKET</p><h1>Belajar lebih jauh</h1>
+        <article class="plan-card selected"><b>Gratis</b><h2>Rp0</h2><p>30% materi | komunitas dasar</p></article>
+        <article class="plan-card"><b>Ngulik Plus</b><h2>Rp49.000/bln</h2><p>Semua kelas | sertifikat | tanya mentor</p></article>
+        <article class="plan-card"><b>Ngulik Pro</b><h2>Rp99.000/bln</h2><p>Semua fitur | mentoring prioritas</p></article>
+        <article class="plan-card"><b>Kelas Satuan</b><h2>Rp6.000</h2><p>Sekali bayar | akses selamanya</p></article>
+        <button class="btn primary wide" data-go="payment">Lanjut Bayar</button><p class="muted tiny center">Metode: QRIS | E-Wallet | Transfer</p>
+      </section>
+
+      <section class="screen" id="payment">
+        <button class="back" data-go="plans">← Pilih Paket</button><h1>Pembayaran</h1><div class="info-box"><b>Ngulik Plus</b><h2>Rp49.000/bulan</h2></div>
+        <p class="eyebrow">PILIH METODE</p><div class="stack"><button class="pay-option selected">QRIS</button><button class="pay-option">E-Wallet (GoPay, OVO, DANA)</button><button class="pay-option">Transfer Bank</button></div>
+        <button class="btn primary wide" id="payBtn">Bayar Sekarang (Simulasi)</button><p class="muted tiny center">Pembayaran ini hanya simulasi, tidak ada uang yang ditagihkan.</p>
+      </section>
+
+      <section class="screen" id="payment-success">
+        <div class="result-mark">✓</div><h1 class="center">Berhasil!</h1><div class="reward-card"><h2>Ngulik Plus</h2><p>Status demo: Aktif</p><p class="muted">Pembayaran simulasi berhasil dicatat pada perangkat ini.</p></div>
+        <button class="btn primary wide" data-go="home">Mulai Belajar</button><button class="btn wide" data-go="profile">Lihat Profil</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" id="bottomNav">
+      <button data-go="home" class="nav-item active"><span>⌂</span>Beranda</button>
+      <button data-go="paths" class="nav-item"><span>▤</span>Jalur</button>
+      <button data-go="community" class="nav-item"><span>◎</span>Komunitas</button>
+      <button data-go="profile" class="nav-item"><span>○</span>Profil</button>
+    </nav>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
